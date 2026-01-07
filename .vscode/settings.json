@@ -1,0 +1,6 @@
+{
+  "go.testEnvVars": {
+    "GO_ENV": "test"
+  },
+  "go.buildFlags": ["-tags=wireinject"]
+}
